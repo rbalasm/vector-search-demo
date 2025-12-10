@@ -1,0 +1,13 @@
+spring:
+    application:
+        name: vector-search-demo
+    ai:
+        openai:
+            api-key: ${OPENAI_API_KEY}
+        vectorstore:
+            pgvector:
+                initialize-schema: true
+    datasource:
+        url: jdbc:postgresql://localhost:5432/postgres
+        username: postgres
+        password: postgres
