@@ -3,15 +3,16 @@
 A demo application showcasing vector search capabilities using Spring AI and PGVector.
 
 ## Tech Stack
+- **JDK 21**: Requires JDK 21 or higher.
 - **Spring AI**: Integrates AI features into Spring applications.
 - **PGVector**: PostgreSQL extension for efficient vector similarity search.
 
 ## Endpoints
 
 ### 1. `/load`
-- **Method:** GET
+- **Method:** POST
 - **Description:** Loads documents into the vector store from the `products-100.csv` file located in the `resources/docs` folder.
-- **Query Parameter:** None.
+- **Request Body:** None.
 - **Response:** Success message or error details.
 
 ### 2. `/search`

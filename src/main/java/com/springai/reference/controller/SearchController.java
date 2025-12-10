@@ -8,6 +8,7 @@ import jakarta.validation.constraints.NotNull;
 import java.util.List;
 import org.springframework.ai.document.Document;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 
 
@@ -20,7 +21,7 @@ public class SearchController {
         this.searchService = searchService;
     }
     
-    @GetMapping("/load")
+    @PostMapping("/load")
     public String loadDocuments() {
         searchService.loadDocuments();
         return "Document Loaded";
